@@ -1,0 +1,1 @@
+- W05 · GitHub Copilot CLI · Used for: building the shop-helper agent from ready blocks; writing total_wait_days, its tests and docs/total-wait.md; committing · Checked by: copilot skill list, the lock by hand, /env, git status, uv run pytest, total_wait_days(1500) = 12 by hand
